@@ -13,7 +13,7 @@
 
 ### 已有风格示例说明
 
-- **方法线索**：文档记录命令行 `python styletransfer_splat.py example-broche-rose-gold.splat --stylePath style_ims/style100.jpg --samplingRate 1.5`（对应开源实现候选：[davidmhart/FastSplatStyler](https://github.com/davidmhart/FastSplatStyler)，具体提交 SHA 与源码待路杰然补充提交）。
+- **方法线索**：文档记录命令行 `python styletransfer_splat.py example-broche-rose-gold.splat --stylePath style_ims/style100.jpg --samplingRate 1.5`（对应开源实现候选：[davidmhart/FastSplatStyler](https://github.com/davidmhart/FastSplatStyler)，固定Commit SHA:69bb28cda850fbe6e3c4f136a73c2dbe000afcbb. 源码已归档至本地。
 - **候选风格**：梵高《星月夜》方向（参考图 `style100.jpg`，蓝黄冷暖对比、流动笔触与厚涂油画色彩特征）。
 - **本地模型产物**（存放于 `outputs/stylization/`，不纳入 Git）：
   - 原版输入：`example-broche-rose-gold.splat`（`4,157,728` 字节，`129,929` 个高斯点）
